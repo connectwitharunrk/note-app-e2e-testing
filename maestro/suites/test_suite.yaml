@@ -1,0 +1,16 @@
+appId: com.arunrk.notesapp
+---
+
+- launchApp
+
+- runFlow:
+    file: ../tests/create_note.yaml
+
+
+- runFlow:
+    file: ../tests/edit_note.yaml
+
+- runFlow:
+    file: ../tests/delete_note.yaml
+
+- assertVisible: "Add Note"

@@ -1,0 +1,22 @@
+appId: com.arunrk.notesapp
+env:
+  BUTTON_ADD_NOTE: "Add note"
+  FIELD_TITLE: "Title"
+  FIELD_DESCRIPTION: "Description"
+  BUTTON_SAVE: "Save"
+---
+- runScript:
+  file: ../scripts/generatedNoteData.js
+
+- tapOn: ${BUTTON_ADD_NOTE}
+
+- tapOn: ${FIELD_TITLE}
+- inputText: ${output.noteTitle}
+
+- tapOn: ${FIELD_DESCRIPTION}
+- inputText: ${output.noteDesc}
+
+- tapOn: ${BUTTON_SAVE}
+
+- assertVisible: ${output.noteTitle}
+

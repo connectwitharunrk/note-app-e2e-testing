@@ -1,0 +1,13 @@
+appId: com.arunrk.notesapp
+env:
+  BUTTON_DELETE: "Delete Note"
+---
+- launchApp
+
+- runFlow: ../helpers/add_single_note.yaml
+
+- tapOn:
+    text: ${BUTTON_DELETE}
+    index: 0
+
+- assertVisible: ${output.noteTitle}

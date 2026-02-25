@@ -1,0 +1,33 @@
+appId: com.arunrk.notesapp
+---
+env:
+  BUTTON_EDIT: "Edit"
+  FIELD_TITLE: "Title"
+  FIELD_DESCRIPTION: "Description"
+  BUTTON_SAVE: "Save"
+---
+- launchApp
+
+- runFlow: ../helpers/add_single_note.yaml
+
+- tapOn: ${output.noteTitle}
+
+- tapOn: ${FIELD_TITLE}
+- longPressOn: ${FIELD_TITLE}
+- tapOn: "Select all"
+- pressKey: backspace
+
+- runScript:
+  file: ../scripts/generatedNoteData.js
+
+- inputText: ${output.noteTitle}
+
+- tapOn: ${FIELD_DESCRIPTION}
+- longPressOn: ${FIELD_DESCRIPTION}
+- tapOn: "Select all"
+- pressKey: backspace
+- inputText: ${output.noteDesc}
+
+- tapOn: ${BUTTON_SAVE}
+
+- assertVisible: ${output.noteTitle}

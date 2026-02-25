@@ -1,0 +1,7 @@
+appId: com.arunrk.notesapp
+---
+- launchApp
+- repeat:
+    times: 2
+    commands:
+      - runFlow: ../helpers/add_single_note.yaml
