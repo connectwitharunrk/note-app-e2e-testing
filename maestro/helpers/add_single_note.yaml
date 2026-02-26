@@ -1,12 +1,12 @@
-appId: com.arunrk.notesapp
+appId: com.arunrk.newnotes
 env:
-  BUTTON_ADD_NOTE: "Add note"
+  BUTTON_ADD_NOTE: "Add Note"
   FIELD_TITLE: "Title"
   FIELD_DESCRIPTION: "Description"
   BUTTON_SAVE: "Save"
 ---
-- runScript:
-  file: ../scripts/generatedNoteData.js
+- runScript: 
+    file: ../scripts/generateNoteDate.js
 
 - tapOn: ${BUTTON_ADD_NOTE}
 

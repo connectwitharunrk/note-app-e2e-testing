@@ -1,7 +1,5 @@
-appId: com.arunrk.notesapp
----
+appId: com.arunrk.newnotes
 env:
-  BUTTON_EDIT: "Edit"
   FIELD_TITLE: "Title"
   FIELD_DESCRIPTION: "Description"
   BUTTON_SAVE: "Save"
@@ -18,7 +16,7 @@ env:
 - pressKey: backspace
 
 - runScript:
-  file: ../scripts/generatedNoteData.js
+    file: ../scripts/generateNoteDate.js
 
 - inputText: ${output.noteTitle}
 

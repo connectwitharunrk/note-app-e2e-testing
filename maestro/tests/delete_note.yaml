@@ -1,6 +1,6 @@
-appId: com.arunrk.notesapp
+appId: com.arunrk.newnotes
 env:
-  BUTTON_DELETE: "Delete Note"
+  BUTTON_DELETE: "Delete"
 ---
 - launchApp
 

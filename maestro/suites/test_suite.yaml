@@ -1,11 +1,10 @@
-appId: com.arunrk.notesapp
+appId: com.arunrk.newnotes
 ---
 
 - launchApp
 
 - runFlow:
     file: ../tests/create_note.yaml
-
 
 - runFlow:
     file: ../tests/edit_note.yaml
